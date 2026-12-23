@@ -39,4 +39,3 @@ editing the sites. A site pinned to an exact version says so in its row.
 | `tiennm99/noitu` | https://noitu.miti99.dev/ | `web/src/app.html` | `data-position="top-right"`, `data-offset="170"` | Live; clears the word input and the lobby buttons |
 | `tiennm99/vngeoguessr` | https://vngeoguessr.vercel.app/ | `src/app/layout.js` (Next.js) | `data-position="bottom-left"`, `data-offset="114"` | Live; clears the Skip button and the guess map controls |
 | `tiennm99/rplace` | https://rplace.tiennm99.workers.dev/ | `src/index.html` | `data-position="bottom-left"`, `data-offset="80"` | Live; clears the draw toolbar and the colour strip |
-| `tiennm99/loto` | https://tiennm99.github.io/loto/ and https://lootoo.web.app/ | `web/src/app.html` | `data-position="top-left"`, `data-offset="24"` | Live; web version only, not the Android app |
