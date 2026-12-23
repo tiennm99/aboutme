@@ -36,3 +36,7 @@ editing the sites. A site pinned to an exact version says so in its row.
 | `mtstd/rubik` | https://mtstd.github.io/rubik/ | `index.html` | `data-position="top-left"` | Live; clears the panel buttons |
 | `tiennm99/demo-gitlab-mirror` | https://tiennm99.gitlab.io/demo-gitlab-mirror/ and https://tiennm99.github.io/demo-gitlab-mirror/ | `docs/index.html` | defaults | Live; edit the GitLab source, never the GitHub mirror |
 | `tiennm99/laisaochodung` | https://tiennm99.github.io/laisaochodung/ and https://laisaochodung.pages.dev/ | `index.html` | `data-offset="96"` | Live; hidden on the driving screen, and `public/_headers` allows the script, Worker and avatar hosts |
+| `tiennm99/noitu` | https://noitu.miti99.dev/ | `web/src/app.html` | `data-position="top-right"`, `data-offset="170"` | Live; clears the word input and the lobby buttons |
+| `tiennm99/vngeoguessr` | https://vngeoguessr.vercel.app/ | `src/app/layout.js` (Next.js) | `data-position="bottom-left"`, `data-offset="114"` | Live; clears the Skip button and the guess map controls |
+| `tiennm99/rplace` | https://rplace.tiennm99.workers.dev/ | `src/index.html` | `data-position="bottom-left"`, `data-offset="80"` | Live; clears the draw toolbar and the colour strip |
+| `tiennm99/loto` | https://tiennm99.github.io/loto/ and https://lootoo.web.app/ | `web/src/app.html` | `data-position="top-left"`, `data-offset="24"` | Live; web version only, not the Android app |
