@@ -26,11 +26,7 @@ editing the sites. A site pinned to an exact version says so in its row.
 | `tiennm99/thuvienhoangphap` | https://tiennm99.github.io/thuvienhoangphap/ | `layouts/partials/docs/inject/head.html` (Hugo) | defaults | Live |
 | `tiennm99/nocturne` | https://tiennm99.github.io/nocturne/ | `exampleSite/layouts/_partials/head/custom.html` (Hugo) | defaults | Live; the theme demo only |
 | `tiennm99/ocrot` | https://tiennm99.github.io/ocrot/ | `layouts/partials/head.html` (Hugo) | defaults | Live; the file is a copy of the theme's, so update it with the theme |
-| `bymiti/mtmath` | https://bymiti.github.io/mtmath/ | `src/app.html` (SvelteKit) | defaults | Live; its Content-Security-Policy lists the script, Worker and avatar hosts |
-| `bymiti/mtchemistry` | https://bymiti.github.io/mtchemistry/ | `src/app.html`, synced from `bymiti/mtmath` | defaults | Live; its Content-Security-Policy lists the script, Worker and avatar hosts |
-| `bymiti/mtphysics` | https://bymiti.github.io/mtphysics/ | `src/app.html`, synced from `bymiti/mtmath` | defaults | Live; its Content-Security-Policy lists the script, Worker and avatar hosts |
-| `bymiti/mtbiology` | https://bymiti.github.io/mtbiology/ | `src/app.html`, synced from `bymiti/mtmath` | defaults | Live; its Content-Security-Policy lists the script, Worker and avatar hosts |
-| `bymiti/mtinformatics` | https://bymiti.github.io/mtinformatics/ | `src/app.html` (SvelteKit) | `data-offset="248"` | Live; its Content-Security-Policy lists the script, Worker and avatar hosts; the offset clears the step player on phones |
+| `bymiti/mtschool` | https://bymiti.github.io/mtschool/ | `src/app.html` (SvelteKit) | `data-offset="248"` | Live; its Content-Security-Policy lists the script, Worker and avatar hosts; the offset clears the step player of the algorithm lessons on phones |
 | `tiennm99/sokoban` | https://tiennm99.github.io/sokoban/ | `index.html` | `data-position="bottom-left"`, `data-offset="16"` | Live; clears the d-pad |
 | `mtstd/tilt-maze` | https://mtstd.github.io/tilt-maze/ | `index.html` | `data-offset="80"` | Live; clears the start hint |
 | `mtstd/rubik` | https://mtstd.github.io/rubik/ | `index.html` | `data-position="top-left"` | Live; clears the panel buttons |
